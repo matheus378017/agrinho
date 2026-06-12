@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPlaneta: O Guia Interativo do Meio Ambiente</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f7f4;
+            color: #2c3e50;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-style: italic;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #1b5e20;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            padding: 1rem 1.5rem;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #4caf50;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Seções */
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #2e7d32;
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Layout de Conteúdo com Imagens Menores */
+        .conteudo-flex {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .conteudo-flex.invertido {
+            flex-direction: row-reverse;
+        }
+
+        /* Estilo das Imagens Pequenas e Ilustrativas */
+        .img-pequena {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #81c784;
+            flex-shrink: 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        /* Elementos Interativos (Quiz) */
+        .quiz-container {
+            background-color: #e8f5e9;
+            padding: 1.5rem;
+            border-left: 5px solid #2e7d32;
+            border-radius: 4px;
+            margin-top: 1.5rem;
+        }
+
+        .btn-quiz {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.2rem;
+            margin: 0.5rem 0.5rem 0 0;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .btn-quiz:hover {
+            background-color: #1b5e20;
+        }
+
+        .resultado-quiz {
+            margin-top: 1rem;
+            font-weight: bold;
+            color: #1b5e20;
+        }
+
+        /* Contador de Ações Interativo */
+        .contador-painel {
+            text-align: center;
+            background: linear-gradient(135deg, #a5d6a7, #81c784);
+            padding: 2rem;
+            border-radius: 8px;
+            color: #1b5e20;
+        }
+
+        .contador-numero {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .conteudo-flex, .conteudo-flex.invertido {
+                flex-direction: column;
+                align-items: center;
+            }
+            .img-pequena {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>EcoPlaneta Viva</h1>
+        <p>Muitas histórias, muita ciência e pequenas ações que mudam o mundo!</p>
+    </header>
+
+    <nav>
+        <a href="#biodiversidade">Biodiversidade</a>
+        <a href="#aquecimento">Clima e Aquecimento</a>
+        <a href="#poluicao">O Perigo do Plástico</a>
+        <a href="#interativo">Desafio Interativo</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="biodiversidade">
+            <h2>1. A Incrível Teia da Biodiversidade</h2>
+            
+            <div class="conteudo-flex">
+                <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=300" alt="Muda de planta brotando" class="img-pequena">
+                <div>
+                    <p>A biodiversidade é a impressionante variedade de vida que habita o nosso planeta, abrangendo desde os menores micro-organismos e fungos até as gigantescas baleias-azuis e as imensas florestas tropicais. Cada espécie, por menor que pareça, desempenha um papel absolutamente crucial na manutenção do equilíbrio ecológico global.</p>
+                    <p>Pense na natureza como uma gigantesca e complexa teia de fios conectados. Se você remove um único fio, toda a estrutura começa a balançar. As plantas produzem o oxigênio que respiramos através da fotossíntese; os insetos e pássaros polinizam as flores, permitindo a produção de frutos e sementes que servem de alimento para outros animais, inclusive nós, seres humanos.</p>
+                </div>
+            </div>
+
+            <div class="conteudo-flex invertido">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=300" alt="Paisagem de floresta" class="img-pequena">
+                <div>
+                    <p>Infelizmente, as atividades humanas têm acelerado a taxa de extinção de espécies em ritmos alarmantes. O desmatamento para a criação de pastagens e monoculturas, a expansão urbana desordenada, a caça ilegal e o tráfico de animais silvestres fragmentam os habitats naturais, deixando as espécies sem refúgio ou recursos para sobreviver.</p>
+                    <p>Proteger a biodiversidade não é apenas salvar animais fofos da extinção; é garantir a segurança alimentar da humanidade, a pureza das nossas fontes de água potável e a descoberta de novos medicamentos baseados em princípios ativos encontrados em plantas e florestas que ainda sequer estudamos completamente.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="aquecimento">
+            <h2>2. Clima e o Efeito Estufa: Entendendo a Ciência</h2>
+            
+            <div class="conteudo-flex">
+                <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=300" alt="Fumaça saindo de chaminé de fábrica" class="img-pequena">
+                <div>
+                    <p>O efeito estufa é, originalmente, um fenômeno natural e benéfico. Sem ele, a Terra seria um bloco de gelo sem vida, com temperaturas médias abaixo de -18°C. Gases como o dióxido de carbono ($CO_2$) e o metano ($CH_4$) retêm o calor do Sol na atmosfera na medida certa. O grande problema começou com a Revolução Industrial e a queima massiva de combustíveis fósseis (como carvão, gasolina e diesel).</p>
+                    <p>Ao queimarmos esses recursos para gerar energia e movimentar nossos carros, jogamos bilhões de toneladas extras de gases poluentes no ar todos os anos. A atmosfera virou um "cobertor grosso demais", que prende calor além da conta. O resultado direto disso é o aquecimento global, que desencadeia as chamadas mudanças climáticas extremas.</p>
+                </div>
+            </div>
+
+            <div class="conteudo-flex invertido">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=300" alt="Gelo derretendo" class="img-pequena">
+                <div>
+                    <p>O aumento de apenas alguns décimos de grau na temperatura média global já causa impactos devastadores. Estamos testemunhando o derretimento acelerado das geleiras nos polos, o que eleva o nível dos oceanos e ameaça cidades costeiras ao redor do mundo. Além disso, os regimes de chuvas estão completamente desregulados.</p>
+                    <p>Enquanto algumas regiões enfrentam secas históricas que destroem plantações inteiras e secam reservatórios de água, outras sofrem com tempestades torrenciais, inundações severas e furacões cada vez mais destrutivos. Mitigar esses efeitos exige uma transição rápida para fontes de energia limpa e renovável, como a energia solar, eólica e o hidrogênio verde.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="poluicao">
+            <h2>3. O Monstro Invisível: A Invasão dos Plásticos</h2>
+            
+            <div class="conteudo-flex">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=300" alt="Lixo plástico reciclado" class="img-pequena">
+                <div>
+                    <p>O plástico é um material fantástico: durável, leve, barato e moldável. Porém, essas mesmas qualidades o transformaram em uma das maiores ameaças ambientais do nosso século. Um simples copo descartável ou sacola plástica, que você usa por menos de dez minutos, pode demorar mais de 450 anos para se decompor na natureza. Praticamente todo pedaço de plástico já produzido no mundo ainda existe de alguma forma.</p>
+                    <p>Milhões de toneladas desse material chegam aos oceanos todos os anos, levados por rios e ventos a partir de descartes incorretos. Tartarugas marinhas confundem sacolas plásticas com águas-vivas (seu alimento favorito) e acabam morrendo sufocadas ou por desnutrição, já que o estômago fica cheio de lixo indigerível.</p>
+                </div>
+            </div>
+
+            <div class="conteudo-flex invertido">
+                <img src="https://images.unsplash.com/photo-1526951521990-620dc14c214b?w=300" alt="Oceano com lixo" class="img-pequena">
+                <div>
+                    <p>O perigo mais assustador, no entanto, é o **microplástico**. Com a ação do sol, das ondas e do tempo, o plástico grande se fragmenta em pedacinhos minúsculos, menores que 5 milímetros. Esses microplásticos absorvem substâncias tóxicas do ambiente e são ingeridos pelo plâncton e por peixes pequenos, entrando com força total na cadeia alimentar.</p>
+                    <p>Estudos recentes já encontraram partículas de microplástico no sal de cozinha, na água da torneira, na cerveja e até mesmo no sangue humano e em tecidos pulmonares. Evitar o consumo de plásticos de uso único (como canudos, copos e sacolas) e cobrar políticas severas de reciclagem não é mais uma opção, é uma necessidade urgente para a nossa própria saúde.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="interativo">
+            <h2>4. Laboratório Eco-Interativo</h2>
+            <p>Ler sobre o meio ambiente é o primeiro passo, mas agir e testar seus conhecimentos é onde a diversão e a mudança realmente acontecem! Use as ferramentas abaixo para interagir.</p>
+            
+            <div class="quiz-container">
+                <h3>Quiz Rápido: Qual o tempo de decomposição de uma linha de pesca de nylon?</h3>
+                <p>Pense bem, as linhas de pesca são feitas para serem ultra-resistentes na água!</p>
+                <button class="btn-quiz" onclick="verificarQuiz(1)">A) 50 anos</button>
+                <button class="btn-quiz" onclick="verificarQuiz(2)">B) 150 anos</button>
+                <button class="btn-quiz" onclick="verificarQuiz(3)">C) Cerca de 600 anos</button>
+                <div id="resultado-quiz" class="resultado-quiz"></div>
+            </div>
+
+            <br><br>
+
+            <div class="contador-painel">
+                <h3>Simulador de Impacto Positivo</h3>
+                <p>Imagine que você e seus amigos decidiram parar de usar copos plásticos descartáveis no dia a dia. Clique no botão toda vez que simular que evitou o uso de um copo e veja quantos dias de "vida limpa" daríamos ao planeta!</p>
+                <div class="contador-numero" id="num-copos">0</div>
+                <p>Copos plásticos evitados!</p>
+                <button class="btn-quiz" style="background-color: #1b5e20;" onclick="computarCopo()">Evitei +1 Copo!</button>
+                <button class="btn-quiz" style="background-color: #78909c;" onclick="resetarContador()">Resetar</button>
+                <p id="mensagem-impacto" style="margin-top: 1rem; font-weight: bold; text-align: center;"></p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido para um Amanhã Mais Verde. Use a informação para transformar o mundo!</p>
+    </footer>
+
+    <script>
+        // Função para o funcionamento do Quiz
+        function verificarQuiz(opcao) {
+            const resultado = document.getElementById('resultado-quiz');
+            if (opcao === 3) {
+                resultado.innerHTML = "🎉 Resposta CORRETA! Uma linha de nylon pode durar cerca de 600 anos no fundo do mar, prendendo e matando animais em um fenômeno triste chamado 'pesca fantasma'.";
+                resultado.style.color = "#1b5e20";
+            } else {
+                resultado.innerHTML = "❌ Quase lá! É ainda mais tempo. Tente novamente!";
+                resultado.style.color = "#b71c1c";
+            }
+        }
+
+        // Função para o Contador de Impacto
+        let totalCopos = 0;
+        function computarCopo() {
+            totalCopos++;
+            document.getElementById('num-copos').innerText = totalCopos;
+            
+            const msg = document.getElementById('mensagem-impacto');
+            
+            // Mensagens dinâmicas baseadas no número de cliques
+            if(totalCopos < 5) {
+                msg.innerText = "Bom começo! Cada pequena ação conta.";
+            } else if (totalCopos >= 5 && totalCopos < 15) {
+                msg.innerText = "Incrível! Você acabou de salvar uma pequena tartaruga de confundir esse lixo com comida.";
+            } else if (totalCopos >= 15) {
+                msg.innerText = "Sensacional! Com essa quantidade, você já está engajando uma comunidade inteira pelo desperdício zero! 🌍";
+            }
+        }
+
+        function resetarContador() {
+            totalCopos = 0;
+            document.getElementById('num-copos').innerText = totalCopos;
+            document.getElementById('mensagem-impacto').innerText = "";
+        }
+    </script>
+</body>
+</html>
